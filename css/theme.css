@@ -1,0 +1,229 @@
+/* =========================================================================
+   HydroLink Design Tokens — Deep Pine & Gold Amber (Light & Dark Modes)
+   ========================================================================= */
+
+:root,
+[data-theme="light"] {
+  /* Brand palette */
+  --pine-950: #0E1D15;
+  --pine-900: #12241A;
+  --pine-800: #1A3A2A;
+  --pine-700: #234935;
+  --pine-600: #2E5A36;
+  --pine-500: #3E7247;
+  --pine-100: #E7F0EA;
+  --pine-50: #F2F7F3;
+
+  --gold-500: #D4AF37;
+  --gold-400: #E5A93B;
+  --gold-300: #F2CE6B;
+  --gold-100: #FCF4DF;
+  --gold-50: #FEFBF2;
+  --gold-text: #7A5C0C;
+
+  /* Semantic surfaces (Light Mode) */
+  --bg-body: #F9F5EB;
+  --bg-body-alt: #F3EDE0;
+  --bg-surface: #FFFFFF;
+  --bg-surface-muted: #F6F2E8;
+  --bg-surface-elevated: #FFFFFF;
+  --bg-header: #1A3A2A;
+  --bg-header-soft: #234935;
+  --bg-input: #FFFFFF;
+  --bg-table-head: #F4EFE4;
+  --bg-table-hover: #FAF7F0;
+
+  --text-primary: #14271D;
+  --text-secondary: #485A4F;
+  --text-muted: #6C7D72;
+  --text-on-pine: #F9F5EB;
+  --text-on-pine-muted: rgba(249, 245, 235, 0.78);
+  --text-on-gold: #142419;
+
+  --border: #E5DEC9;
+  --border-strong: #D2C8AE;
+  --border-header: rgba(212, 175, 55, 0.28);
+
+  /* Status tokens */
+  --ok-bg: #E3F5E9;
+  --ok-text: #166534;
+  --ok-border: #B5E4C5;
+
+  --warn-bg: #FEF3D1;
+  --warn-text: #8A5A00;
+  --warn-border: #F4D57A;
+
+  --info-bg: #E0F0FA;
+  --info-text: #0C5682;
+  --info-border: #B0D8F0;
+
+  --danger-bg: #FDE8E8;
+  --danger-text: #A61B1B;
+  --danger-border: #F5BDBD;
+
+  /* Shadows & Radii */
+  --shadow-sm: 0 2px 8px rgba(26, 58, 42, 0.06);
+  --shadow-md: 0 8px 24px rgba(26, 58, 42, 0.09);
+  --shadow-lg: 0 18px 46px rgba(14, 29, 21, 0.14);
+  --shadow-gold: 0 6px 18px rgba(212, 175, 55, 0.28);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-pill: 999px;
+
+  --font-sans: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+
+  --header-h: 68px;
+  --container-max: 1320px;
+}
+
+/* Dark Mode — Deepest Pine Night & Gold Amber */
+[data-theme="dark"] {
+  --bg-body: #0E1D15;
+  --bg-body-alt: #12241A;
+  --bg-surface: #1A3224;
+  --bg-surface-muted: #152A1E;
+  --bg-surface-elevated: #1F3B2B;
+  --bg-header: #0B1710;
+  --bg-header-soft: #162B1F;
+  --bg-input: #112218;
+  --bg-table-head: #14281D;
+  --bg-table-hover: #213E2D;
+
+  --text-primary: #F3EFE4;
+  --text-secondary: #C5CFC8;
+  --text-muted: #8FA396;
+  --text-on-pine: #F9F5EB;
+  --text-on-pine-muted: rgba(249, 245, 235, 0.72);
+  --text-on-gold: #0E1D15;
+
+  --border: rgba(212, 175, 55, 0.18);
+  --border-strong: rgba(212, 175, 55, 0.34);
+  --border-header: rgba(212, 175, 55, 0.25);
+
+  --pine-100: rgba(46, 90, 54, 0.4);
+  --pine-50: rgba(46, 90, 54, 0.22);
+  --gold-100: rgba(212, 175, 55, 0.16);
+  --gold-50: rgba(212, 175, 55, 0.08);
+  --gold-text: #F0CA60;
+
+  --ok-bg: rgba(34, 197, 94, 0.16);
+  --ok-text: #7BEBA3;
+  --ok-border: rgba(74, 222, 128, 0.32);
+
+  --warn-bg: rgba(229, 169, 59, 0.18);
+  --warn-text: #F7CE6D;
+  --warn-border: rgba(229, 169, 59, 0.36);
+
+  --info-bg: rgba(56, 189, 248, 0.16);
+  --info-text: #7CD6FB;
+  --info-border: rgba(56, 189, 248, 0.34);
+
+  --danger-bg: rgba(248, 113, 113, 0.16);
+  --danger-text: #FCA5A5;
+  --danger-border: rgba(248, 113, 113, 0.34);
+
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.38);
+  --shadow-lg: 0 20px 54px rgba(0, 0, 0, 0.5);
+  --shadow-gold: 0 0 22px rgba(212, 175, 55, 0.28);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg-body);
+  color: var(--text-primary);
+  line-height: 1.5;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.22s ease, color 0.22s ease;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.page-main {
+  flex: 1;
+  padding: 22px 0 48px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.text-muted { color: var(--text-muted); }
+.text-secondary { color: var(--text-secondary); }
+.text-gold { color: var(--gold-text); }
+.text-ok { color: var(--ok-text); }
+.text-danger { color: var(--danger-text); }
+.text-warn { color: var(--warn-text); }
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.fw-600 { font-weight: 600; }
+.fw-700 { font-weight: 700; }
+.fw-800 { font-weight: 800; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; }
+.mt-1 { margin-top: 6px; }
+.mt-2 { margin-top: 12px; }
+.mt-3 { margin-top: 18px; }
+.mt-4 { margin-top: 24px; }
+.mb-1 { margin-bottom: 6px; }
+.mb-2 { margin-bottom: 12px; }
+.mb-3 { margin-bottom: 18px; }
+.mb-4 { margin-bottom: 24px; }
+.flex { display: flex; }
+.flex-col { display: flex; flex-direction: column; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.flex-wrap { flex-wrap: wrap; }
+.gap-1 { gap: 6px; }
+.gap-2 { gap: 10px; }
+.gap-3 { gap: 16px; }
+.gap-4 { gap: 22px; }
+.w-full { width: 100%; }
